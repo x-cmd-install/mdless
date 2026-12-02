@@ -24,13 +24,13 @@ x install mdless
 
 ## OpenSSF Scorecard 评分
 
-总评分: **2.4 / 10**
+总评分: **3.4 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 3/22 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Token-Permissions** (-1/10) — No tokens found
+- **Dangerous-Workflow** (-1/10) — no workflows found
 
 ## 源代码
 
@@ -54,12 +54,12 @@ x install mdless
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 1 | 0 | 1 | 0 | 5 |
-| last60d | 2026-10-02 | 1 | 1 | 0 | 1 | 0 | 5 |
-| 90d | 2026-09-02 | 1 | 1 | 0 | 2 | 0 | 5 |
-| last180d | 2026-06-04 | 2 | 2 | 0 | 3 | 0 | 11 |
-| 360d | 2025-12-06 | 5 | 6 | 0 | 3 | 0 | 24 |
-| last720d | 2024-12-11 | 17 | 7 | 0 | 9 | 2 | 80 |
+| 30d | 2026-11-02 | 1 | 1 | 0 | 1 | 0 | 5 |
+| last60d | 2026-10-03 | 1 | 1 | 0 | 1 | 0 | 5 |
+| 90d | 2026-09-03 | 1 | 1 | 0 | 2 | 0 | 5 |
+| last180d | 2026-06-05 | 2 | 2 | 0 | 3 | 0 | 11 |
+| 360d | 2025-12-07 | 5 | 6 | 0 | 3 | 0 | 24 |
+| last720d | 2024-12-12 | 17 | 7 | 0 | 9 | 2 | 80 |
 
 ## 改进这些数据
 
@@ -70,4 +70,4 @@ mdless 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T18:24:41Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T23:02:56Z._
