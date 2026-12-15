@@ -54,12 +54,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 1 | 0 | 1 | 0 | 5 |
-| last60d | 2026-10-15 | 1 | 1 | 0 | 1 | 0 | 5 |
-| 90d | 2026-09-15 | 1 | 1 | 0 | 2 | 0 | 5 |
-| last180d | 2026-06-17 | 2 | 2 | 0 | 3 | 0 | 11 |
-| 360d | 2025-12-19 | 5 | 6 | 0 | 3 | 0 | 24 |
-| last720d | 2024-12-24 | 15 | 6 | 0 | 9 | 2 | 71 |
+| 30d | 2026-11-15 | 1 | 1 | 0 | 1 | 0 | 5 |
+| last60d | 2026-10-16 | 1 | 1 | 0 | 1 | 0 | 5 |
+| 90d | 2026-09-16 | 1 | 1 | 0 | 2 | 0 | 5 |
+| last180d | 2026-06-18 | 2 | 2 | 0 | 3 | 0 | 11 |
+| 360d | 2025-12-20 | 5 | 6 | 0 | 3 | 0 | 24 |
+| last720d | 2024-12-25 | 15 | 6 | 0 | 9 | 2 | 71 |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for mdless lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:38:43Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T20:53:38Z._
