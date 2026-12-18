@@ -12,15 +12,15 @@ x install mdless
 
 ## Code insight
 
-Total: **4,442** lines of code across **42** files in the top 5 languages.
+Total: **4,555** lines of code across **43** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Ruby | 4,355 | 174 | 330 | 19 |
+| Ruby | 4,468 | 176 | 350 | 20 |
 | Rakefile | 63 | 0 | 8 | 1 |
 | Fish | 17 | 2 | 1 | 1 |
 | Gherkin | 7 | 0 | 1 | 1 |
-| Markdown | 0 | 1,216 | 480 | 20 |
+| Markdown | 0 | 1,230 | 484 | 20 |
 
 ## OpenSSF Scorecard
 
@@ -39,27 +39,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.1.70` (2026-11-26)
-- **Last commit**: 2026-11-26
+- **Latest**: `2.1.72` (2026-12-17)
+- **Last commit**: 2026-12-17
 
 ## Popularity
 
-- **Stars**: 983 · **Forks**: 43 · **Open issues**: 100 · **Contributors**: 10
+- **Stars**: 983 · **Forks**: 43 · **Open issues**: 101 · **Contributors**: 10
 
 ## Totals (cumulative)
 
-- **Releases**: 89 · **Merged PRs**: 20 · **Open PRs**: 0 · **Closed issues**: 83 · **Open issues**: 17 · **Commits**: 422
+- **Releases**: 90 · **Merged PRs**: 20 · **Open PRs**: 0 · **Closed issues**: 84 · **Open issues**: 17 · **Commits**: 429
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 1 | 1 | 0 | 1 | 0 | 5 |
-| last60d | 2026-10-18 | 1 | 1 | 0 | 1 | 0 | 5 |
-| 90d | 2026-09-18 | 1 | 1 | 0 | 2 | 0 | 5 |
-| last180d | 2026-06-20 | 2 | 2 | 0 | 3 | 0 | 11 |
-| 360d | 2025-12-22 | 5 | 6 | 0 | 3 | 0 | 24 |
-| last720d | 2024-12-27 | 15 | 6 | 0 | 9 | 2 | 71 |
+| 30d | 2026-11-18 | 2 | 1 | 0 | 2 | 0 | 12 |
+| last60d | 2026-10-19 | 2 | 1 | 0 | 2 | 0 | 12 |
+| 90d | 2026-09-19 | 2 | 1 | 0 | 3 | 0 | 12 |
+| last180d | 2026-06-21 | 3 | 2 | 0 | 4 | 0 | 18 |
+| 360d | 2025-12-23 | 6 | 6 | 0 | 4 | 0 | 31 |
+| last720d | 2024-12-28 | 16 | 6 | 0 | 10 | 2 | 78 |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for mdless lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T08:35:01Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:37:29Z._
