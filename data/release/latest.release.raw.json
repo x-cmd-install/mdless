@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/ttscoff/mdless/releases/458838392",
-  "assets_url": "https://api.github.com/repos/ttscoff/mdless/releases/458838392/assets",
-  "upload_url": "https://uploads.github.com/repos/ttscoff/mdless/releases/458838392/assets{?name,label}",
-  "html_url": "https://github.com/ttscoff/mdless/releases/tag/2.1.70",
-  "id": 458838392,
+  "url": "https://api.github.com/repos/ttscoff/mdless/releases/486401894",
+  "assets_url": "https://api.github.com/repos/ttscoff/mdless/releases/486401894/assets",
+  "upload_url": "https://uploads.github.com/repos/ttscoff/mdless/releases/486401894/assets{?name,label}",
+  "html_url": "https://github.com/ttscoff/mdless/releases/tag/2.1.72",
+  "id": 486401894,
   "author": {
     "login": "ttscoff",
     "id": 47833,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAnNjhs4bWVF4",
-  "tag_name": "2.1.70",
+  "node_id": "RE_kwDOAnNjhs4c_edm",
+  "tag_name": "2.1.72",
   "target_commitish": "develop",
-  "name": "2.1.70",
+  "name": "2.1.72",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-11-26T01:29:48Z",
-  "updated_at": "2026-11-26T01:29:51Z",
-  "published_at": "2026-11-26T01:29:51Z",
+  "created_at": "2026-12-17T13:17:46Z",
+  "updated_at": "2026-12-17T13:17:50Z",
+  "published_at": "2026-12-17T13:17:50Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/ttscoff/mdless/tarball/2.1.70",
-  "zipball_url": "https://api.github.com/repos/ttscoff/mdless/zipball/2.1.70",
-  "body": "Invalid format: git. Available formats: def_list, bunch, markdown, keepachangelog\n"
+  "tarball_url": "https://api.github.com/repos/ttscoff/mdless/tarball/2.1.72",
+  "zipball_url": "https://api.github.com/repos/ttscoff/mdless/zipball/2.1.72",
+  "body": "## [2.1.72] - 2026-12-17\n\n### Changed\n\n- **iTerm image output:** iTerm is detected from TERM_PROGRAM, so iTerm uses its own format.\n- **Default theme:** Updated default heading and emphasis colors for cleaner scanning, removing heading padding characters and visible bold asterisks.\n\n### New\n\n- **Bundled themes:** Added built-in theme support and bundled the classic original theme as `brett` (selectable with `-t brett` or `:theme: brett`), while preserving user overrides in `~/.config/mdless/`.\n\n### Fixed\n\n- **Kitty image output:** kitty terminals get kitty image output instead of sixels.\n- **Full-path less pager:** Automatically pass `-FXr` when `$PAGER` is set to a full path such as `/usr/bin/less` so ANSI colors are preserved.\n\n[2.1.72]: https://github.com/ttscoff/mdless/releases/tag/v2.1.72\n"
 }
