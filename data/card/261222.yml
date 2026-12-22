@@ -1,0 +1,122 @@
+about:
+  description: ""
+  license: MIT
+  homepage: 
+  head: a8f6b6f
+  archived: false
+  latestVersion: "2.1.72"
+  latestRelease: "2.1.72"
+  latestPrerelease: ""
+  collectedAt: 2026-12-22T06:59:09Z
+timeline:
+  created: 2015-08-20
+  lastCommit: 2026-12-17
+  lastVersion: 2026-12-17
+  lastRelease: 2026-12-17
+  lastPrerelease: 
+popularity:
+  star: 983
+  watcher: 11
+  fork: 43
+  release: 90
+  contributor: 10
+  pullRequest: 21
+  issue: 101
+language:
+  Ruby: 155270
+  Shell: 639
+  Gherkin: 263
+totalBytes: 156172
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 2
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 2
+    openIssue: 0
+    commit: 7
+  last60d:
+    since: 2026-10-23
+    release: 2
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 2
+    openIssue: 0
+    commit: 12
+  last90d:
+    since: 2026-09-23
+    release: 2
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 3
+    openIssue: 0
+    commit: 12
+  last180d:
+    since: 2026-06-25
+    release: 3
+    mergedPR: 1
+    openPR: 0
+    closedIssue: 3
+    openIssue: 0
+    commit: 12
+  last360d:
+    since: 2025-12-27
+    release: 6
+    mergedPR: 6
+    openPR: 0
+    closedIssue: 4
+    openIssue: 0
+    commit: 31
+  last720d:
+    since: 2025-01-01
+    release: 16
+    mergedPR: 6
+    openPR: 0
+    closedIssue: 10
+    openIssue: 2
+    commit: 78
+total:
+  release: 90
+  mergedPR: 20
+  openPR: 0
+  closedIssue: 84
+  openIssue: 17
+  commit: 429
+---
+path: /home/runner/.x-repo/github.com/ttscoff/mdless
+collectedAt: 2026-12-22T06:59:11Z
+loc:
+  Ruby:
+    code: 4468
+    comments: 176
+    blanks: 350
+    files: 20
+  Rakefile:
+    code: 63
+    comments: 0
+    blanks: 8
+    files: 1
+  Fish:
+    code: 17
+    comments: 2
+    blanks: 1
+    files: 1
+  Gherkin:
+    code: 7
+    comments: 0
+    blanks: 1
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1230
+    blanks: 484
+    files: 20
+total:
+  code: 4667
+  comments: 1411
+  blanks: 848
+  files: 43
+---
+
+---
