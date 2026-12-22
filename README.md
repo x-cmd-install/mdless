@@ -22,16 +22,6 @@ Total: **4,555** lines of code across **43** files in the top 5 languages.
 | Gherkin | 7 | 0 | 1 | 1 |
 | Markdown | 0 | 1,230 | 484 | 20 |
 
-## OpenSSF Scorecard
-
-Overall score: **3.4 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (-1/10) — No tokens found
-- **Dangerous-Workflow** (-1/10) — no workflows found
-
 ## Source
 
 - **Upstream**: <https://github.com/ttscoff/mdless>
@@ -54,12 +44,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 1 | 0 | 2 | 0 | 7 |
-| last60d | 2026-10-22 | 2 | 1 | 0 | 2 | 0 | 12 |
-| 90d | 2026-09-22 | 2 | 1 | 0 | 3 | 0 | 12 |
-| last180d | 2026-06-24 | 3 | 2 | 0 | 3 | 0 | 12 |
-| 360d | 2025-12-26 | 6 | 6 | 0 | 4 | 0 | 31 |
-| last720d | 2024-12-31 | 16 | 6 | 0 | 10 | 2 | 78 |
+| 30d | 2026-11-22 | 2 | 1 | 0 | 2 | 0 | 7 |
+| last60d | 2026-10-23 | 2 | 1 | 0 | 2 | 0 | 12 |
+| 90d | 2026-09-23 | 2 | 1 | 0 | 3 | 0 | 12 |
+| last180d | 2026-06-25 | 3 | 1 | 0 | 3 | 0 | 12 |
+| 360d | 2025-12-27 | 6 | 6 | 0 | 4 | 0 | 31 |
+| last720d | 2025-01-01 | 16 | 6 | 0 | 10 | 2 | 78 |
 
 ## Improve this data
 
@@ -70,4 +60,4 @@ Install metadata for mdless lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:54:19Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:59:35Z._
